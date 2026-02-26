@@ -1,0 +1,99 @@
+.admin-sidebar {
+    width: 250px;
+    background-color: var(--bg-white);
+    border-right: 1px solid var(--glass-border);
+    height: 100vh;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .admin-sidebar {
+    background-color: var(--bg-light);
+    border-right-color: #333;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.admin-sidebar-header {
+    padding: 0 20px 20px 20px;
+    border-bottom: 1px solid var(--glass-border);
+    margin-bottom: 20px;
+}
+
+[data-theme="dark"] .admin-sidebar-header {
+    border-bottom-color: #333;
+}
+
+.admin-sidebar-header h3 {
+    margin: 0;
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+}
+
+.admin-sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-sidebar-nav li a {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: var(--text-black);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+}
+
+.admin-sidebar-nav li a:hover {
+    background-color: rgba(1, 12, 218, 0.05);
+    color: var(--primary-blue);
+}
+
+.admin-sidebar-nav li a.active {
+    background-color: rgba(1, 12, 218, 0.1);
+    color: var(--primary-blue);
+    border-left-color: var(--primary-blue);
+}
+
+.sidebar-icon {
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid var(--glass-border);
+    margin-top: auto;
+}
+
+[data-theme="dark"] .sidebar-footer {
+    border-top-color: #333;
+}
+
+.logout-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    background-color: transparent;
+    color: var(--accent-red);
+    border: 1px solid var(--accent-red);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: var(--accent-red);
+    color: white;
+}

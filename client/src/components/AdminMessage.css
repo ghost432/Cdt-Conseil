@@ -1,0 +1,204 @@
+.admin-message-container {
+    padding: 20px;
+}
+
+.admin-message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.admin-message-header h2 {
+    margin: 0;
+    color: var(--primary-blue);
+}
+
+.message-count {
+    background: var(--bg-white);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-grey);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .message-count {
+    background: var(--bg-light);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.messages-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message-card {
+    background: var(--bg-white);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+[data-theme="dark"] .message-card {
+    background: var(--bg-light);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.message-card.unread {
+    border-left-color: var(--accent-red);
+    background-color: rgba(255, 45, 45, 0.02);
+}
+
+[data-theme="dark"] .message-card.unread {
+    background-color: rgba(255, 45, 45, 0.05);
+}
+
+.message-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.message-subject {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.message-subject h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--text-black);
+}
+
+.new-badge {
+    background-color: var(--accent-red);
+    color: white;
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.message-date-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.message-date {
+    font-size: 0.85rem;
+    color: var(--text-grey);
+}
+
+.btn-mark-read {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: 1px solid var(--accent-red);
+    color: var(--accent-red);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-mark-read:hover {
+    background: var(--accent-red);
+    color: white;
+}
+
+.message-sender-info {
+    font-size: 0.95rem;
+    color: var(--text-grey);
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+[data-theme="dark"] .message-sender-info {
+    border-bottom-color: #333;
+}
+
+.message-sender-info a {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.message-sender-info a:hover {
+    text-decoration: underline;
+}
+
+.message-content-body {
+    color: var(--text-black);
+    line-height: 1.6;
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+}
+
+.no-messages {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-grey);
+    font-size: 1.1rem;
+    background: var(--bg-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .no-messages {
+    background: var(--bg-light);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.btn-pagination {
+    background: var(--bg-white);
+    border: 1px solid var(--glass-border);
+    color: var(--text-black);
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+[data-theme="dark"] .btn-pagination {
+    background: var(--bg-light);
+    border-color: #333;
+}
+
+.btn-pagination:not(:disabled):hover {
+    background: var(--primary-blue);
+    color: white;
+    border-color: var(--primary-blue);
+}
+
+.btn-pagination:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.page-indicator {
+    font-size: 0.9rem;
+    color: var(--text-grey);
+    font-weight: 500;
+}

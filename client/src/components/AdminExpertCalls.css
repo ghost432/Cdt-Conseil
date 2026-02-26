@@ -1,0 +1,130 @@
+.admin-ec-container {
+    padding: 20px;
+}
+
+.admin-ec-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.admin-ec-header h2 {
+    color: var(--primary-blue);
+    margin: 0;
+    font-size: 24px;
+}
+
+[data-theme="dark"] .admin-ec-header h2 {
+    color: var(--text-white);
+}
+
+.ec-count {
+    color: #666;
+    font-weight: 500;
+}
+
+[data-theme="dark"] .ec-count {
+    color: #aaa;
+}
+
+.ec-list {
+    display: grid;
+    gap: 20px;
+}
+
+.ec-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+[data-theme="dark"] .ec-card {
+    background: #1a1a24;
+    border-color: #333;
+}
+
+.ec-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+[data-theme="dark"] .ec-card-header {
+    border-color: #333;
+}
+
+.ec-subject h4 {
+    margin: 0 0 5px 0;
+    color: var(--primary-blue);
+    font-size: 18px;
+}
+
+[data-theme="dark"] .ec-subject h4 {
+    color: var(--accent-red);
+}
+
+.ec-date {
+    font-size: 13px;
+    color: #888;
+}
+
+.ec-time-badge {
+    background: #fdf2e9;
+    color: #e67e22;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #fad7bc;
+}
+
+[data-theme="dark"] .ec-time-badge {
+    background: rgba(230, 126, 34, 0.1);
+    color: #f39c12;
+    border-color: rgba(230, 126, 34, 0.3);
+}
+
+.ec-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.ec-notes {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #555;
+    border-left: 4px solid var(--primary-blue);
+}
+
+[data-theme="dark"] .ec-notes {
+    background: #2a2a36;
+    color: #ddd;
+}
+
+.ec-notes strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.ec-notes p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.no-ec {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+    background: white;
+    border-radius: 12px;
+}

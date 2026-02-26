@@ -1,0 +1,156 @@
+.admin-sl-container {
+    padding: 20px;
+}
+
+.admin-sl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.admin-sl-header h2 {
+    color: var(--primary-blue);
+    margin: 0;
+    font-size: 24px;
+}
+
+[data-theme="dark"] .admin-sl-header h2 {
+    color: var(--text-white);
+}
+
+.sl-count {
+    color: #666;
+    font-weight: 500;
+}
+
+[data-theme="dark"] .sl-count {
+    color: #aaa;
+}
+
+.sl-list {
+    display: grid;
+    gap: 20px;
+}
+
+.sl-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+[data-theme="dark"] .sl-card {
+    background: #1a1a24;
+    border-color: #333;
+}
+
+.sl-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+[data-theme="dark"] .sl-card-header {
+    border-color: #333;
+}
+
+.sl-subject h4 {
+    margin: 0 0 5px 0;
+    color: var(--primary-blue);
+    font-size: 18px;
+}
+
+[data-theme="dark"] .sl-subject h4 {
+    color: var(--accent-red);
+}
+
+.sl-date {
+    font-size: 13px;
+    color: #888;
+}
+
+.sl-status-badge {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+[data-theme="dark"] .sl-status-badge {
+    background: rgba(25, 118, 210, 0.2);
+    color: #90caf9;
+}
+
+.sl-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    font-size: 14px;
+    color: #444;
+}
+
+[data-theme="dark"] .info-item {
+    color: #ccc;
+}
+
+.info-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.info-item a {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+[data-theme="dark"] .info-item a {
+    color: #90caf9;
+}
+
+.sl-notes {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #555;
+    border-left: 4px solid var(--accent-red);
+}
+
+[data-theme="dark"] .sl-notes {
+    background: #2a2a36;
+    color: #ddd;
+}
+
+.sl-notes strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.sl-notes p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.no-sl {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .no-sl {
+    background: #1a1a24;
+    color: #aaa;
+}

@@ -1,0 +1,159 @@
+.admin-user-container {
+    padding: 20px;
+}
+
+.admin-user-header {
+    margin-bottom: 30px;
+}
+
+.admin-user-header h2 {
+    color: var(--primary-blue);
+    margin: 0;
+}
+
+.admin-user-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+}
+
+@media (max-width: 900px) {
+    .admin-user-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+.user-creation-card,
+.users-list-card {
+    background: var(--bg-white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .user-creation-card,
+[data-theme="dark"] .users-list-card {
+    background: var(--bg-light);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.user-creation-card h3,
+.users-list-card h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: var(--text-black);
+    font-size: 1.2rem;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 10px;
+}
+
+[data-theme="dark"] .user-creation-card h3,
+[data-theme="dark"] .users-list-card h3 {
+    border-bottom-color: #333;
+    color: var(--text-white);
+}
+
+.user-creation-form .form-group {
+    margin-bottom: 15px;
+}
+
+.user-creation-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-grey);
+}
+
+.user-creation-form input,
+.user-creation-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    background: var(--bg-white);
+    color: var(--text-black);
+}
+
+[data-theme="dark"] .user-creation-form input,
+[data-theme="dark"] .user-creation-form select {
+    background: #0a0b10;
+    border-color: #333;
+    color: var(--text-white);
+}
+
+.btn-create-user {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-create-user:hover {
+    background: #010ab5;
+}
+
+.create-status {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.create-status.success {
+    color: green;
+}
+
+.create-status.error {
+    color: var(--accent-red);
+}
+
+/* Table styling */
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--glass-border);
+    color: var(--text-black);
+}
+
+[data-theme="dark"] .users-table th,
+[data-theme="dark"] .users-table td {
+    border-bottom-color: #333;
+    color: var(--text-white);
+}
+
+.users-table th {
+    font-weight: 600;
+    color: var(--text-grey);
+    font-size: 0.9rem;
+}
+
+.role-badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.role-badge.admin {
+    background-color: rgba(1, 12, 218, 0.1);
+    color: var(--primary-blue);
+    border: 1px solid var(--primary-blue);
+}
+
+.role-badge.user {
+    background-color: rgba(128, 128, 128, 0.1);
+    color: var(--text-grey);
+    border: 1px solid var(--text-grey);
+}

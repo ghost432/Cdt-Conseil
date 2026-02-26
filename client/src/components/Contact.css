@@ -1,0 +1,227 @@
+.contact-page {
+    padding-top: 100px;
+    /* Offset for fixed header */
+    min-height: calc(100vh - 200px);
+}
+
+.contact-header {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-black);
+    margin-bottom: 30px;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+[data-theme="dark"] .contact-header {
+    color: var(--text-white);
+}
+
+.contact-header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    font-size: 18px;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    padding-bottom: 120px;
+    /* Space before footer */
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-card {
+    background: var(--bg-light);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+[data-theme="dark"] .info-card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-icon {
+    font-size: 40px;
+    color: var(--accent-red);
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--text-black);
+}
+
+.info-card p {
+    color: var(--text-grey);
+    font-size: 15px;
+}
+
+.contact-form-container {
+    background: var(--bg-white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dark"] .contact-form-container {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-black);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--glass-border);
+    border-radius: 5px;
+    background: var(--bg-light);
+    color: var(--text-black);
+    font-family: var(--font-body);
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+[data-theme="dark"] .form-group input,
+[data-theme="dark"] .form-group textarea,
+[data-theme="dark"] .PhoneInputInput {
+    border: 1px solid #333;
+    background: var(--bg-light);
+    color: var(--text-black);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.PhoneInputInput:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+}
+
+.PhoneInput {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--glass-border);
+    border-radius: 5px;
+    background: var(--bg-light);
+    transition: border-color 0.3s ease;
+    padding-left: 15px;
+}
+
+[data-theme="dark"] .PhoneInput {
+    border-color: #333;
+}
+
+.PhoneInput:focus-within {
+    border-color: var(--primary-blue);
+}
+
+.PhoneInputInput {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    padding-left: 10px;
+    border: none;
+    background: transparent;
+    color: var(--text-black);
+    font-size: 16px;
+    font-family: var(--font-body);
+}
+
+.PhoneInputInput:focus {
+    outline: none;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.map-container {
+    max-width: 1200px;
+    width: calc(100% - 30px);
+    margin: 30px auto 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .map-container {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form .btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.contact-form .btn:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+    border-color: #aaa;
+}
+
+.form-success-msg {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .form-success-msg {
+    background: rgba(46, 125, 50, 0.2);
+    color: #81c784;
+}
+
+.form-error-msg {
+    background: #ffdbdb;
+    color: #cc0000;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .form-error-msg {
+    background: rgba(204, 0, 0, 0.2);
+    color: #ff8888;
+}
+
+@media (max-width: 992px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+}

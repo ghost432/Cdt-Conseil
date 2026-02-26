@@ -1,0 +1,57 @@
+.subscription-londres-page {
+    padding-top: 140px;
+    padding-bottom: 80px;
+    background-color: var(--bg-white);
+}
+
+[data-theme="dark"] .subscription-londres-page {
+    background-color: var(--bg-dark);
+}
+
+.sl-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.sl-header h1 {
+    font-size: 36px;
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+[data-theme="dark"] .sl-header h1 {
+    color: var(--text-white);
+}
+
+.sl-header p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+}
+
+[data-theme="dark"] .sl-header p {
+    color: #aaa;
+}
+
+.sl-form {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--glass-border);
+}
+
+[data-theme="dark"] .sl-form {
+    background: var(--bg-light);
+    border-color: #333;
+}
+
+@media (max-width: 768px) {
+    .sl-form {
+        padding: 25px;
+    }
+}
