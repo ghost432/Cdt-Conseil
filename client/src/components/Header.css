@@ -220,6 +220,10 @@ nav {
     }
 
     .header-cta {
-        display: none;
+        display: none !important;
+    }
+
+    .lang-switcher span {
+        display: none !important;
     }
 }
