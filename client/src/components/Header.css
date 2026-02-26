@@ -218,4 +218,8 @@ nav {
     .nav a {
         font-size: 20px;
     }
+
+    .header-cta {
+        display: none;
+    }
 }
